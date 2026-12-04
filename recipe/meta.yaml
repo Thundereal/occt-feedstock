@@ -4,7 +4,7 @@
 # novtk_*_103 / all_*_203, so a realthunder build is distinguishable from
 # (and preferred over) conda-forge's 100/200 at equal channel priority.
 # Bump it with the source URL: the version stays 8.0.1 while the fork moves.
-{% set build = 4 %}
+{% set build = 5 %}
 
 {% set build = build + 100 %}   # [variant == "novtk"]
 {% set build = build + 200 %}   # [variant == "all"]
@@ -28,8 +28,8 @@ source:
   # The archive is 60 MB, unpacks in seconds, and is the form conda-forge's
   # own occt recipe uses.  Nothing here reads the GIT_* variables a git
   # source would have set.
-  url: https://github.com/realthunder/OCCT/archive/08ca43165926e768c8642de68000c4cc5d31c722.tar.gz
-  sha256: 6b210d8845bee47f6e9dcc954e506d82ea26d2e8314cea24afdf9114cd12e8c8
+  url: https://github.com/realthunder/OCCT/archive/10965ff98703a3f3fde94ebee85314078519556b.tar.gz
+  sha256: a50162f109cd9e5aeba545c4fc4c945d322ca2b13e520d0f246af8687792df2f
   patches:
     # conda-forge's patch; verified to apply to the fork tree, which
     # does not touch that CMake region.
